@@ -1,1 +1,2 @@
-Welcome to the offline-qr-code wiki!
+* Have a look at our [FAQ](FAQ).
+* See an explanation of the list of [permissions this add-on requires](Permissions).

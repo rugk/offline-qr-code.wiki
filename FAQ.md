@@ -9,3 +9,9 @@ This will create an SVG image.
 If you generate your QR code as a canvas, you can save it in a similar way as a PNG image
 
 ![right click menu on QR code -> Save Image As…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveOld%E2%80%93Canvas.png)
+
+## What is a Quiet Zone?
+
+A "quiet zone" is the white border around the QR code. The quiet zone is used to buffer the code from its surroundings to prevent any adjacent images or text from being interpreted as part of the code image itself and interfering with the scanning of the code.
+
+![Structure of a QR code, highlighting functional elements](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrQuietZone.png)

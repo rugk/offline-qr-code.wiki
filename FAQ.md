@@ -15,3 +15,5 @@ If you generate your QR code as a canvas, you can save it in a similar way as a 
 A "quiet zone" is the white border around the QR code. The quiet zone is used to buffer the code from its surroundings to prevent any adjacent images or text from being interpreted as part of the code image itself and interfering with the scanning of the code.
 
 ![Structure of a QR code, highlighting functional elements. By Bobmath CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0 ), via Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/QR_Code_Structure_Example_3.svg/640px-QR_Code_Structure_Example_3.svg.png)
+
+Image from [Wikipedia Commons](https://commons.wikimedia.org/wiki/File:QR_Code_Structure_Example_3.svg).

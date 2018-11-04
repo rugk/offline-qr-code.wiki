@@ -1,1 +1,1 @@
-* Have a look at our [FAQ](FAQ).
+* Werf' einen Blick auf unsere [FAQ](FAQ-(de_DE)).

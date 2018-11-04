@@ -1,21 +1,21 @@
-## How to save the QR code on disk?
+## Wie speichere ich den QR-Code?
 
-Just right-click on the QR code and save it:
+Klicke einfach rechts auf den Qr-Code und speichere ihn:
 
-![right click menu on QR code -> Save QR code](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
+![Rechtsklick auf QR-Code -> Speichere QR-Code](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
 
-This will create an SVG image.
+In diesem Beispiel wird ein SVG-Bild erstellt.
 
-If you generate your QR code as a canvas, you can save it in a similar way as a PNG image
+Wenn du den QR-Code als Canvas generierst, kannst du ihn auf ähnliche Weise als PNG-Bild abspeichern.
 
-![right click menu on QR code -> Save Image As…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveOld%E2%80%93Canvas.png)
+![Rechtsklick auf QR-Code -> QR-Code abspeichern -> Speicher Bild als…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveOld%E2%80%93Canvas.png)
 
-## What is a Quiet Zone?
+## Was ist die „quiet zone‟?
 
-A "quiet zone" is the white border around the QR code. The quiet zone is used to buffer the code from its surroundings to prevent any adjacent images or text from being interpreted as part of the code image itself and interfering with the scanning of the code.
-Increasing it can improve the readability/"scannability" of a QR code for some QR code readers.
+Die „quiet zone‟ ist ein weißer Rand um den QR-Code. Diese Zone wird benutzt, um den Code von seinber Umgebung abzutrennen, um zu verhindern, dass nahegelegende Bilder oder Text als Teil des QR-Codes interpretiert werden and damit das Scannen des Codes negativ beinflussen.
+Diesen Wert zu erhöhen kann sich positiv auf die Lesbarkeit/„Scanbarkeit‟ eines QR-Codes für einige QR-Code-Leser auswirken.
 
-This image shows the quiet zone in _green_:   
-![Structure of a QR code, highlighting functional elements. Green part outside of QR code itself shows the "quiet zone"](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/QR_Code_Structure_Example_3.svg/640px-QR_Code_Structure_Example_3.svg.png)
+Folgendes Bild zeigt die „quiet zone‟ in _grün_:   
+![Struktur eines QR-Codes mit dem funktionalen Elementen hervorgehoben. Der grüne Teil um den QR-Code herum ist die „quiet zone‟](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/QR_Code_Structure_Example_3.svg/640px-QR_Code_Structure_Example_3.svg.png)
 
-Image from [Wikipedia Commons](https://commons.wikimedia.org/wiki/File:QR_Code_Structure_Example_3.svg) by _Bobmath_ [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en).
+Bild von [Wikipedia Commons](https://commons.wikimedia.org/wiki/File:QR_Code_Structure_Example_3.svg), erstellt von _Bobmath_ [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en).

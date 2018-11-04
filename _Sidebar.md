@@ -5,6 +5,6 @@
 
 # German
 
-* [Hauptseite](Hauptseite-(de_DE))
-* [FAQ](FAQ-(de_DE))
+* [Hauptseite](Hauptseite)
+* [FAQ](FAQ-(deutsch))
 

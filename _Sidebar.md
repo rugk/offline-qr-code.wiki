@@ -5,6 +5,6 @@
 
 # German
 
-* [Home](Home_de)
-* [FAQ](FAQ_de)
+* [Home](Home (de_DE))
+* [FAQ](FAQ (de_DE))
 

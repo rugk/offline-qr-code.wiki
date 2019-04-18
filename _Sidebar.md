@@ -3,7 +3,7 @@
 * [Home](Home)
 * [FAQ](FAQ)
 
-#French
+# French
 
 * [Accueil](Accueil)
 * [FAQ](FAQ-(français))

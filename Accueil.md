@@ -1,0 +1,1 @@
+* Jette un oeil à notre [FAQ](FAQ-(français)).

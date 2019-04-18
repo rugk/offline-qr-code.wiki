@@ -4,6 +4,7 @@
 * [FAQ](FAQ)
 
 #French
+
 * [Accueil](Accueil)
 * [FAQ](FAQ-(français))
 

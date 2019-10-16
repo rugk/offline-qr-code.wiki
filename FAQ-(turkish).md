@@ -8,7 +8,7 @@ Bu işlem bir SVG dosyası olarak QR kodu kaydeder.
 
 Eğer QR kodunu bir tuval (canvas) olarak oluşturusanız, benzer yolla kaydedebilirsiniz. Bu şekilde bir PNG dosyası olarak kaydedecektir..
 
-![QR kod üzerinde sağ tıklayın ve -> Save Image As… seçin](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveOld%E2%80%93Canvas.png)
+![QR kod üzerinde sağ tıklayın ve -> Save Image As… seçin](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
 
 ## QR çerçevesi (quiet zone) nedir?
 

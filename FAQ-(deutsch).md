@@ -8,7 +8,7 @@ In diesem Beispiel wird ein SVG-Bild erstellt.
 
 Wenn du den QR-Code als Canvas generierst, kannst du ihn auf ähnliche Weise als PNG-Bild abspeichern.
 
-![Rechtsklick auf QR-Code -> QR-Code abspeichern -> Speicher Bild als…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveOld%E2%80%93Canvas.png)
+![Rechtsklick auf QR-Code -> QR-Code abspeichern -> Speicher Bild als…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
 
 ## Was ist die „quiet zone‟?
 

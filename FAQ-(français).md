@@ -8,7 +8,7 @@ Dans cet exemple on crée une image au format SVG.
 
 Si tu génère ton QR-Code en tant que canevas ("canvas"), tu peux l'enregistrer de la même manière qu'une image PNG.
 
-![clic droit sur le QR-Code -> Enregistrer l'image sous…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveOld%E2%80%93Canvas.png)
+![clic droit sur le QR-Code -> Enregistrer l'image sous…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
 
 ## Qu'est-ce qu'une zone de bordure ?
 

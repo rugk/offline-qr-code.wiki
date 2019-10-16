@@ -1,10 +1,10 @@
 ## How to save the QR code on disk?
 
-Just right-click on the QR code and save it either as a PNG or SVG:
+Just right-click on the QR code and save it either as a SVG or PNG (“image”):
 
-![right click menu on QR code -> Offline QR Code Generator -> Save QR code](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
+![right click menu on QR code -> Offline QR Code Generator -> Save QR code as SVG…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
 
-![right click menu on QR code -> Offline QR Code Generator -> Save Image As…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
+![right click menu on QR code -> Offline QR Code Generator -> Save QR code as image…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
 
 ## What is a quiet zone?
 

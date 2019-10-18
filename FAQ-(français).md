@@ -1,6 +1,6 @@
 ## Comment sauvegarder un QR-Code ?
 
-Fais simplement un clic droit sur le QR-Code et enregistre-le ou SVG ou PNG ("image"):
+Fais simplement un clic droit sur le QR-Code et enregistre-le comme SVG ou PNG ("image"):
 
 ![clic droit sur le QR-Code -> Enregistrer QR code sous SVG…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
 

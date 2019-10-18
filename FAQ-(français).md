@@ -1,16 +1,16 @@
 ## Comment sauvegarder un QR-Code ?
 
-Fais simplement un clic droit sur le QR-Code et enregistre-le :
+Fais simplement un clic droit sur le QR-Code et enregistre-le ou SVG ou PNG ("image"):
 
-![clic droit sur le QR-Code -> Enregistrer QR code](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
+![clic droit sur le QR-Code -> Enregistrer QR code sous SVG…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
 
 Dans cet exemple on crée une image au format SVG.
 
 Si tu génère ton QR-Code en tant que canevas ("canvas"), tu peux l'enregistrer de la même manière qu'une image PNG.
 
-![clic droit sur le QR-Code -> Enregistrer l'image sous…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
+![clic droit sur le QR-Code -> Enregistrer QR code sous image…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
 
-## Qu'est-ce qu'une zone de bordure ?
+## Qu'est-ce qu'une Zone de Bordure ?
 
 Une "zone de bordure" ("quiet zone") est une bordure blanche autour du QR-Code. La zone de bordure est utilisée pour créer un tampon entre le QR-Codeet les éléments autour de lui, pour éviter qu'une image ou un texte adjacent soir interprété comme une partie du QR-Code et interférer avec la lecture du QR-Code.
 L'augmenter peut améliorer la lisibilité d'un QR-Code pour certains lecteurs de QR-Codes.

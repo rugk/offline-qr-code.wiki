@@ -1,8 +1,8 @@
-## How to save the QR code on disk?
+## 如何將二維條碼儲存到磁碟中？
 
-Just right-click on the QR code and save it either as a SVG or PNG (“image”):
+只需按滑鼠右鍵點擊二維條碼，然後另存為 SVG 或 PNG(圖檔）即可:
 
-![right click menu on QR code -> Offline QR Code Generator -> Save QR code as SVG…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
+![滑鼠右鍵點 QR code -> Offline QR Code Generator -> 儲存 QR code as SVG…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSaveSvg.png)
 
 ![right click menu on QR code -> Offline QR Code Generator -> Save QR code as image…](https://raw.githubusercontent.com/rugk/offline-qr-code/master/assets/screenshots/qrSavePng.png)
 

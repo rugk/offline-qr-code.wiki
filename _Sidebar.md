@@ -18,4 +18,9 @@
 * [Anasayfa](Anasayfa)
 * [FAQ](FAQ-(turkish))
 
+# Chinese
+
+* [Home](Home)
+* [FAQ](FAQ)
+
 

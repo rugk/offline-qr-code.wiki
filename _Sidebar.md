@@ -20,7 +20,7 @@
 
 # Chinese
 
-* [主頁](主頁)
+* [主頁](zh_tw)
 * [FAQ](FAQ-(chinese))
 
 

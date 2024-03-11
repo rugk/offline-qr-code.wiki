@@ -1,1 +1,1 @@
-Echa un vistazo a nuestra área de preguntas y respuestas 
+Echa un vistazo a nuestra área de preguntas y respuestas [FAQ](https://github.com/rugk/offline-qr-code/wiki/FAQ-(Spanish)).

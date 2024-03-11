@@ -3,6 +3,11 @@
 * [Home](Home)
 * [FAQ](FAQ)
 
+# Spanish
+
+* [Inicio](Inicio)
+* [FAQ](FAQ-(Spanish))
+
 # French
 
 * [Accueil](Accueil)

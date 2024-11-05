@@ -14,4 +14,4 @@
 這張圖以 _綠色_ 標示了安穩區：  
 ![Structure of a QR code, highlighting functional elements. Green part outside of QR code itself shows the "quiet zone"](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/QR_Code_Structure_Example_3.svg/640px-QR_Code_Structure_Example_3.svg.png)
 
-圖片來自 [Wikipedia Commons](https://commons.wikimedia.org/wiki/File:QR_Code_Structure_Example_3.svg) 由 _Bobmath_ 以 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.zh_TW) 提供。
+圖片來自 [Wikipedia Commons](https://commons.wikimedia.org/wiki/File:QR_Code_Structure_Example_3.svg)，由 _Bobmath_ 以 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.zh_TW) 提供。
